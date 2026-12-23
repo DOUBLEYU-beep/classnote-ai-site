@@ -11,11 +11,11 @@ Local preview: `python3 -m http.server 8765` then open http://127.0.0.1:8765/
 ## Set the contact email (one place)
 Edit `assets/js/config.js`:
 
-    window.CLASSNOTE_CONFIG = { CONTACT_EMAIL: "founder@YOUR-DOMAIN" };
+    window.CLASSNOTE_CONFIG = { CONTACT_EMAIL: "founder@classnote.dpdns.org" };
 
 Every email shown on every page (footer, contact, about, FAQ, CTA, privacy, terms) is filled from this one constant.
 The HTML also carries `founder@classnote.dpdns.org` as a no-JavaScript fallback, so run
-`grep -rl DOMAIN_PLACEHOLDER .` and replace it there too if you want the fallback to match.
+`grep -rl founder@<domain> .` and replace it there too if you want the fallback to match.
 
 ## Files
 - index.html — landing page (hero with real v2.2 card, embedded live demo, 3-step workflow, privacy architecture, roadmap, about, FAQ)
