@@ -1,0 +1,41 @@
+name: Enable GitHub Pages
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/enable-pages.yml']
+
+permissions:
+  contents: read
+  pages: write
+
+jobs:
+  enable:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check current Pages status
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/pages || echo "pages not configured yet"
+      - name: Try to enable Pages from main /
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST repos/${{ github.repository }}/pages \
+            -f 'source[branch]=main' -f 'source[path]=/' \
+            && echo "created" || echo "create failed"
+      - name: Try to set custom domain
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X PUT repos/${{ github.repository }}/pages \
+            -f 'source[branch]=main' -f 'source[path]=/' \
+            -f cname=classnote.dpdns.org \
+            && echo "updated" || echo "update failed"
+      - name: Show Pages status
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/pages || echo "pages still not configured"
