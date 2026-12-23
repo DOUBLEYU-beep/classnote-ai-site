@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live demo — ClassNote AI</title>
+<meta name="description" content="Try ClassNote AI in your browser: draft a personal end-of-term comment, preview the printable card and A4 cut-line layout, remove a signature background, and download Word and Excel files.">
+<meta name="theme-color" content="#F7F4EE">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' rx='8' fill='%2323402F'/%3E%3Cpath d='M8 10.5c0-1.1.9-2 2-2h12c1.1 0 2 .9 2 2V23l-3.2-2.2H10c-1.1 0-2-.9-2-2v-8.3Z' fill='%23F7F4EE'/%3E%3Cpath d='M11.5 13h9M11.5 16.2h6' stroke='%2323402F' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/instrument-serif-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/fonts/inter-var.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/config.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="ClassNote AI home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8" fill="#23402F"/><path d="M8 10.5c0-1.1.9-2 2-2h12c1.1 0 2 .9 2 2V23l-3.2-2.2H10c-1.1 0-2-.9-2-2v-8.3Z" fill="#F7F4EE"/><path d="M11.5 13h9M11.5 16.2h6" stroke="#23402F" stroke-width="1.6" stroke-linecap="round"/></svg><span>ClassNote <em>AI</em></span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html#product" class="hide-md">Product</a>
+      <a href="demo.html" aria-current="page">Live demo</a>
+      <a href="index.html#privacy" class="hide-md">Privacy</a>
+      <a href="index.html#roadmap" class="hide-md">Roadmap</a>
+    </nav>
+    <div class="nav-cta"><a class="btn btn-primary btn-sm" href="#studio">Open the studio</a></div>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow">Live demo · English preview</span>
+    <h1>The comment studio, <em style="font-style:italic;color:var(--green)">in your browser.</em></h1>
+    <p>Everything on this page runs locally on your device. Use sample pupils or type your own details, switch between the card and the A4 print sheet, clean up a handwritten signature, and download real .docx and .xlsx files for a sample class.</p>
+  </div>
+</section>
+<section class="demo-page">
+  <div class="wrap">
+    <div class="demo-shell" data-demo id="studio">
+      <div class="demo-top">
+        <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="title">ClassNote AI · comment studio <span class="badge"><span class="dot"></span>Runs locally in your browser</span></div>
+        <div class="seg" role="group" aria-label="Preview mode">
+          <button type="button" data-view="card" aria-pressed="true">Card</button>
+          <button type="button" data-view="a4" aria-pressed="false">A4 sheet</button>
+        </div>
+      </div>
+      <div class="demo-grid">
+        <form class="demo-form" onsubmit="return false" aria-label="Comment inputs">
+          <div class="row-2">
+            <div class="field"><label for="d-name">Student's first name</label><input id="d-name" type="text" maxlength="24" autocomplete="off"></div>
+            <div class="field"><label for="d-grade">Grade</label>
+              <select id="d-grade"><option value="1">Grade 1</option><option value="2">Grade 2</option><option value="3">Grade 3</option><option value="4">Grade 4</option><option value="5">Grade 5</option><option value="6">Grade 6</option></select>
+            </div>
+          </div>
+          <div class="field">
+            <span class="lbl" id="traits-lbl">Traits <span class="hint">· pick up to two</span></span>
+            <div class="chips" id="d-traits" role="group" aria-labelledby="traits-lbl"></div>
+          </div>
+          <div class="field">
+            <label for="d-moment">One specific small moment <span class="hint">· what this child actually did</span></label>
+            <textarea id="d-moment" maxlength="180"></textarea>
+            <div class="examples"><span>Try a sample pupil:</span><button type="button" data-example="0">Maya</button><button type="button" data-example="1">Leo</button><button type="button" data-example="2">Hana</button></div>
+          </div>
+          <div class="field"><label for="d-progress">Progress this term <span class="hint">· optional</span></label><input id="d-progress" type="text" maxlength="160" autocomplete="off"></div>
+          <div class="stack-2">
+            <div class="field"><span class="lbl">Length</span>
+              <div class="seg" role="group" aria-label="Length">
+                <button type="button" data-length="short" aria-pressed="false">Short</button>
+                <button type="button" data-length="standard" aria-pressed="false">Standard</button>
+                <button type="button" data-length="letter" aria-pressed="true">Letter</button>
+              </div>
+            </div>
+            <div class="field"><span class="lbl">Wording</span>
+              <div class="seg" role="group" aria-label="Wording">
+                <button type="button" data-style="letter" aria-pressed="true">To the pupil</button>
+                <button type="button" data-style="report" aria-pressed="false">Report card</button>
+              </div>
+            </div>
+          </div>
+          <div class="field"><span class="lbl">Paper</span>
+            <div class="seg" role="group" aria-label="Paper">
+              <button type="button" data-paper="books" aria-pressed="true">Books</button>
+              <button type="button" data-paper="starry" aria-pressed="false">Starry</button>
+              <button type="button" data-paper="bamboo" aria-pressed="false">Ink bamboo</button>
+              <button type="button" data-paper="sheep" aria-pressed="false">Winter</button>
+            </div>
+          </div>
+          <div class="row-2">
+            <div class="field"><label for="d-w">Card width (cm)</label><input id="d-w" type="text" inputmode="decimal" value="12"></div>
+            <div class="field"><label for="d-h">Card height (cm)</label><input id="d-h" type="text" inputmode="decimal" value="8.6"></div>
+          </div>
+          <label class="range-row" style="margin-top:0"><input id="d-sign" type="checkbox" checked style="width:16px;height:16px;accent-color:var(--green)"> Show the teacher's handwritten signature</label>
+          <div class="demo-actions">
+            <button type="button" class="btn btn-soft btn-sm" id="d-another">Try another wording</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="d-copy">Copy comment</button>
+          </div>
+        </form>
+        <div class="demo-preview">
+          <div class="preview-bar">
+            <div class="comment-tools"><span class="meta" id="d-words"></span><span class="status" id="d-status" role="status"></span></div>
+            <span class="meta">Sample names only · nothing is uploaded</span>
+          </div>
+          <div class="stage" data-view="card">
+            <div class="card-wrap">
+              <div class="card" data-card data-paper="books">
+                <div class="c-in">
+                  <div class="c-title"></div>
+                  <div class="c-dear"></div>
+                  <div class="c-body"></div>
+                  <div class="c-sign"><img alt="Teacher's handwritten signature" style="display:none"><div class="c-sign-name"></div><div>January 2027</div></div>
+                </div>
+              </div>
+            </div>
+            <div class="a4" aria-label="A4 print layout preview"><div class="a4-grid"></div><div class="a4-note"></div></div>
+          </div>
+          <p class="cliche-note" id="d-cliche"></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="demo-extra">
+      <div class="panel" id="roster">
+        <h2>A sample class, no two openings alike</h2>
+        <p class="sub">Six sample pupils from a Grade 3 class. Each comment is drafted from that pupil's traits and moment, and openings are rotated so neighbouring comments don't start the same way. <span id="roster-unique" style="color:var(--green-2)"></span></p>
+        <div class="table-scroll">
+          <table class="roster-table">
+            <thead><tr><th>No.</th><th>Name</th><th>Traits</th><th>Report-card comment</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div class="panel-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="roster-docx">Download Word (.docx)</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="roster-xlsx">Download Excel (.xlsx)</button>
+          <span style="font-size:13px;color:var(--muted)">Generated in your browser</span>
+        </div>
+      </div>
+
+      <div class="panel" id="siglab">
+        <h2>Signature background removal</h2>
+        <p class="sub">A phone photo of a signature on white paper, with a shadow across the page. The background is removed locally, the way the product does it. Upload your own photo to try it.</p>
+        <div class="sig-lab">
+          <div class="sig-box"><img id="sig-before" alt="Original photo of a handwritten signature on paper"><span class="tag">Original photo</span></div>
+          <div class="sig-box check"><canvas id="sig-after" aria-label="Signature with background removed"></canvas><span class="tag">Transparent PNG</span></div>
+        </div>
+        <label class="range-row">Removal strength <input id="sig-strength" type="range" min="8" max="32" value="16"> <span id="sig-strength-val">16%</span></label>
+        <div class="panel-actions">
+          <label class="btn btn-ghost btn-sm upload-label">Upload a signature photo<input id="sig-upload" type="file" accept="image/*"></label>
+          <button type="button" class="btn btn-ghost btn-sm" id="sig-reset">Use sample</button>
+          <button type="button" class="btn btn-soft btn-sm" id="sig-use">Use on the card above</button>
+        </div>
+        <p id="sig-status" role="status" style="margin-top:12px;font-size:13px;color:var(--muted)"></p>
+      </div>
+    </div>
+    <p style="margin-top:26px;font-size:14px;color:var(--muted)">Demo notes: sample names are fictional. The shipping product (v2.2) has a Chinese interface; this page is an English preview of the same workflow. Uploaded images are processed in your browser and are not sent anywhere.</p>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8" fill="#23402F"/><path d="M8 10.5c0-1.1.9-2 2-2h12c1.1 0 2 .9 2 2V23l-3.2-2.2H10c-1.1 0-2-.9-2-2v-8.3Z" fill="#F7F4EE"/><path d="M11.5 13h9M11.5 16.2h6" stroke="#23402F" stroke-width="1.6" stroke-linecap="round"/></svg><span>ClassNote <em>AI</em></span></a>
+        <p class="foot-about">An offline-first drafting and printable-card studio for elementary school homeroom teachers. Built and run as a one-person company by Qinshuang Yu in Xiamen, China.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="demo.html">Live demo</a></li>
+          <li><a href="index.html#product">How it works</a></li>
+          <li><a href="index.html#privacy">Privacy-first design</a></li>
+          <li><a href="index.html#roadmap">Roadmap</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="index.html#about">About the founder</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a data-email href="mailto:founder@classnote.dpdns.org">founder@classnote.dpdns.org</a></li>
+          <li>Xiamen, Fujian, China</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> ClassNote AI. All rights reserved.</span>
+      <span>Student data stays on the teacher's device.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/demo.js"></script>
+</body>
+</html>

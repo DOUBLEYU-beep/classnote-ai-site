@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClassNote AI — End-of-term comments, written for each child</title>
+<meta name="description" content="ClassNote AI is an offline-first drafting and printable-card studio that helps elementary school homeroom teachers write personal, cliché-free end-of-term comments, add their handwritten signature, and export print-ready A4 layouts and Word/Excel files.">
+<meta name="theme-color" content="#F7F4EE">
+<meta property="og:title" content="ClassNote AI — End-of-term comments, written for each child">
+<meta property="og:description" content="Offline-first comment drafting and printable cards for elementary homeroom teachers. Try the live demo in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/letter-books.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' rx='8' fill='%2323402F'/%3E%3Cpath d='M8 10.5c0-1.1.9-2 2-2h12c1.1 0 2 .9 2 2V23l-3.2-2.2H10c-1.1 0-2-.9-2-2v-8.3Z' fill='%23F7F4EE'/%3E%3Cpath d='M11.5 13h9M11.5 16.2h6' stroke='%2323402F' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/instrument-serif-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/fonts/inter-var.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/config.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="ClassNote AI home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8" fill="#23402F"/><path d="M8 10.5c0-1.1.9-2 2-2h12c1.1 0 2 .9 2 2V23l-3.2-2.2H10c-1.1 0-2-.9-2-2v-8.3Z" fill="#F7F4EE"/><path d="M11.5 13h9M11.5 16.2h6" stroke="#23402F" stroke-width="1.6" stroke-linecap="round"/></svg><span>ClassNote <em>AI</em></span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#product" class="hide-md">Product</a>
+      <a href="demo.html">Live demo</a>
+      <a href="#privacy" class="hide-md">Privacy</a>
+      <a href="#roadmap" class="hide-md">Roadmap</a>
+    </nav>
+    <div class="nav-cta"><a class="btn btn-primary btn-sm" href="demo.html">Try the live demo</a></div>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">For elementary school homeroom teachers</span>
+      <h1>End-of-term comments, <em>written for each child.</em></h1>
+      <p class="lead">ClassNote AI turns a class roster, a few traits and one small moment you remember into personal, cliché-free comments. Add your own handwritten signature, lay the cards out on A4 with cut lines, and export clean Word and Excel files. It all runs in the browser, offline.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="demo.html">Try the live demo <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="#product">See how it works</a>
+      </div>
+      <div class="hero-facts">
+        <span>No installation</span>
+        <span>Works offline</span>
+        <span>Student lists never uploaded</span>
+        <span>Real .docx and .xlsx export</span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <figure class="letter" style="margin:0">
+        <div class="letter-inner">
+          <div class="letter-title">老师的一封信<small>A letter from your teacher</small></div>
+          <div class="letter-dear">林知夏 同学：</div>
+          <p class="letter-body">老师发现你听课时坐得很端正，平日里愿意说出自己的想法。老师依然记得你主动帮同桌整理散落的练习册。在阶段表现上，本学期阅读积累和书写工整度稳步提升。往后老师希望你的发言越精彩。</p>
+          <div class="letter-sign"><img class="sig-img" data-hero-sig alt="" style="display:none"><div>班主任</div><div>2027年1月</div></div>
+        </div>
+      </figure>
+      <figcaption class="letter-caption" style="position:static;margin-top:18px">Output from the shipping product (v2.2): a “Letter from your teacher” card with the teacher's handwritten signature, background removed on the device.</figcaption>
+    </div>
+  </div>
+</section>
+
+<section class="problem" aria-label="The problem">
+  <div class="wrap problem-grid">
+    <div class="problem-item">
+      <h3>Fifty pupils, one week</h3>
+      <p>At the end of term a homeroom teacher writes a comment for every child, usually in the same few evenings as reports, grades and parent meetings.</p>
+    </div>
+    <div class="problem-item">
+      <h3>Comments start to sound alike</h3>
+      <p>Tired teachers fall back on stock phrases. Parents notice when several children in the class receive almost the same sentences.</p>
+    </div>
+    <div class="problem-item">
+      <h3>Names are sensitive</h3>
+      <p>Class lists and notes about children should not have to be pasted into an online chatbot. Many school offices also print in black and white.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="demo">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Live demo</span>
+      <h2>Write one comment now.</h2>
+      <p>Choose a grade and traits, add one small moment, and watch the card update. Switch to the A4 sheet to see the print layout with cut lines. This English preview runs entirely in your browser.</p>
+    </div>
+    <div class="demo-shell" data-demo id="demo-studio">
+      <div class="demo-top">
+        <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="title">ClassNote AI · comment studio <span class="badge"><span class="dot"></span>Runs locally in your browser</span></div>
+        <div class="seg" role="group" aria-label="Preview mode">
+          <button type="button" data-view="card" aria-pressed="true">Card</button>
+          <button type="button" data-view="a4" aria-pressed="false">A4 sheet</button>
+        </div>
+      </div>
+      <div class="demo-grid">
+        <form class="demo-form" onsubmit="return false" aria-label="Comment inputs">
+          <div class="row-2">
+            <div class="field"><label for="d-name">Student's first name</label><input id="d-name" type="text" maxlength="24" autocomplete="off"></div>
+            <div class="field"><label for="d-grade">Grade</label>
+              <select id="d-grade"><option value="1">Grade 1</option><option value="2">Grade 2</option><option value="3">Grade 3</option><option value="4">Grade 4</option><option value="5">Grade 5</option><option value="6">Grade 6</option></select>
+            </div>
+          </div>
+          <div class="field">
+            <span class="lbl" id="traits-lbl">Traits <span class="hint">· pick up to two</span></span>
+            <div class="chips" id="d-traits" role="group" aria-labelledby="traits-lbl"></div>
+          </div>
+          <div class="field">
+            <label for="d-moment">One specific small moment <span class="hint">· what this child actually did</span></label>
+            <textarea id="d-moment" maxlength="180"></textarea>
+            <div class="examples"><span>Try a sample pupil:</span><button type="button" data-example="0">Maya</button><button type="button" data-example="1">Leo</button><button type="button" data-example="2">Hana</button></div>
+          </div>
+          
+          <div class="stack-2">
+            <div class="field"><span class="lbl">Length</span>
+              <div class="seg" role="group" aria-label="Length">
+                <button type="button" data-length="short" aria-pressed="false">Short</button>
+                <button type="button" data-length="standard" aria-pressed="false">Standard</button>
+                <button type="button" data-length="letter" aria-pressed="true">Letter</button>
+              </div>
+            </div>
+            <div class="field"><span class="lbl">Wording</span>
+              <div class="seg" role="group" aria-label="Wording">
+                <button type="button" data-style="letter" aria-pressed="true">To the pupil</button>
+                <button type="button" data-style="report" aria-pressed="false">Report card</button>
+              </div>
+            </div>
+          </div>
+          <div class="field"><span class="lbl">Paper</span>
+            <div class="seg" role="group" aria-label="Paper">
+              <button type="button" data-paper="books" aria-pressed="true">Books</button>
+              <button type="button" data-paper="starry" aria-pressed="false">Starry</button>
+              <button type="button" data-paper="bamboo" aria-pressed="false">Ink bamboo</button>
+              <button type="button" data-paper="sheep" aria-pressed="false">Winter</button>
+            </div>
+          </div>
+          
+          <div class="demo-actions">
+            <button type="button" class="btn btn-soft btn-sm" id="d-another">Try another wording</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="d-copy">Copy comment</button>
+          </div>
+        </form>
+        <div class="demo-preview">
+          <div class="preview-bar">
+            <div class="comment-tools"><span class="meta" id="d-words"></span><span class="status" id="d-status" role="status"></span></div>
+            <span class="meta">Sample names only · nothing is uploaded</span>
+          </div>
+          <div class="stage" data-view="card">
+            <div class="card-wrap">
+              <div class="card" data-card data-paper="books">
+                <div class="c-in">
+                  <div class="c-title"></div>
+                  <div class="c-dear"></div>
+                  <div class="c-body"></div>
+                  <div class="c-sign"><img alt="Teacher's handwritten signature" style="display:none"><div class="c-sign-name"></div><div>January 2027</div></div>
+                </div>
+              </div>
+            </div>
+            <div class="a4" aria-label="A4 print layout preview"><div class="a4-grid"></div><div class="a4-note"></div></div>
+          </div>
+          <p class="cliche-note" id="d-cliche"></p>
+        </div>
+      </div>
+    </div>
+    <p style="margin-top:22px;font-size:14.5px;color:var(--muted)">Want the full studio? The <a href="demo.html" style="color:var(--green-2)">demo page</a> adds custom card sizes in centimetres, a whole-class roster with real Word and Excel downloads, and the signature background remover.</p>
+  </div>
+</section>
+
+<section class="section" id="product">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Product workflow</span>
+      <h2>Three steps, from roster to printed card.</h2>
+      <p>The current release, ClassNote AI v2.2, is a single HTML file that teachers open in Chrome, Edge or Safari. No account, no installer.</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <div class="step-num">01</div>
+        <div class="step-figure">
+          <div class="mini-form" aria-hidden="true">
+            <div class="mini-row"><b>Roster</b> Import .xlsx, .csv, .txt or paste names</div>
+            <div class="mini-row"><b>Traits</b> <span class="mini-chip">Focused listener</span> <span class="mini-chip">Kind helper</span></div>
+            <div class="mini-row"><b>Moment</b> Returned a lost pencil case to the office</div>
+            <div class="mini-row"><b>Length</b> Short · Standard · Letter (long)</div>
+          </div>
+        </div>
+        <h3>Personalize</h3>
+        <p>Import the class list and add what you know about each pupil. Comments are drafted from those details, and the wording is varied across the class so pupils don't end up with the same opening.</p>
+        <ul>
+          <li>Roster import from Excel, CSV, TXT or pasted text</li>
+          <li>Several length settings, from short report-book notes to long letters</li>
+          <li>Every draft stays editable by the teacher</li>
+        </ul>
+      </article>
+      <article class="step">
+        <div class="step-num">02</div>
+        <div class="step-figure">
+          <div class="sig-fig">
+            <div class="sig-pane"><img src="assets/img/signature-sample.jpg" alt="A handwritten signature photographed on white paper with a shadow" loading="lazy"><span class="tag">Phone photo</span></div>
+            <div class="sig-pane out"><img data-sig-clean alt="The same signature with the paper background removed" hidden><span class="tag">Background removed</span></div>
+          </div>
+        </div>
+        <h3>Signature &amp; print layout</h3>
+        <p>Photograph a signature written on white paper. The tool removes the paper, shadows and uneven lighting on the device and places the real handwriting on every card. Then choose a card size in centimetres and print on A4 with cut lines.</p>
+        <ul>
+          <li>Signature from a photo, or signed directly on a handwriting pad</li>
+          <li>Custom width and height in centimetres to fit the report booklet</li>
+          <li>Calm watercolour stationery and a black-and-white ink-saving style</li>
+        </ul>
+      </article>
+      <article class="step">
+        <div class="step-num">03</div>
+        <div class="step-figure">
+          <div class="files" aria-hidden="true">
+            <div class="file"><span class="ext">.docx</span><span class="nm">Comment roster as a real, editable Word file</span></div>
+            <div class="file"><span class="ext">.xlsx</span><span class="nm">Class summary: name, traits, comment, length</span></div>
+            <div class="file"><span class="ext">A4</span><span class="nm">Print or save as PDF, with cut lines</span></div>
+            <div class="file"><span class="ext">PNG</span><span class="nm">300 dpi card images</span></div>
+          </div>
+        </div>
+        <h3>Export Word, Excel &amp; A4</h3>
+        <p>Teachers who only need text can copy the whole class or export a Word roster or Excel summary for the school system. Teachers who print get letter paper, greeting cards or small stickers for the report booklet.</p>
+        <ul>
+          <li>Editable .docx that opens in Word or WPS</li>
+          <li>.xlsx summary of the whole class</li>
+          <li>Print / PDF and 300 dpi PNG for the print shop</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="privacy">
+  <div class="wrap privacy-grid">
+    <div>
+      <span class="eyebrow">Privacy-first local architecture</span>
+      <h2 style="font-size:clamp(34px,4vw,52px);margin-top:16px">Children's names never leave the teacher's computer.</h2>
+      <p style="margin-top:18px;font-size:17.5px;color:var(--ink-2)">The product is delivered as one self-contained HTML file. Rosters, comments, signatures and uploaded class badges are processed and stored in the browser on the teacher's own device, and the tool keeps working with the network switched off.</p>
+    </div>
+    <div>
+      <div class="arch" role="img" aria-label="Diagram: roster, comments and signature are processed inside the teacher's browser and saved locally; nothing is sent to a server.">
+        <div class="arch-device">
+          <span class="lbl">Teacher's device</span>
+          <div class="arch-flow">
+            <div class="arch-node"><b>Roster &amp; notes</b>.xlsx · pasted list</div>
+            <span class="arch-arrow" aria-hidden="true">→</span>
+            <div class="arch-node"><b>Browser</b>drafting · layout · signature</div>
+            <span class="arch-arrow" aria-hidden="true">→</span>
+            <div class="arch-node"><b>Exports</b>.docx · .xlsx · PDF · PNG</div>
+          </div>
+          <div class="arch-store">Saved locally in the browser · progress file to continue on another computer</div>
+        </div>
+        <div class="arch-cloud"><span class="x"><s>Cloud server</s></span><span>No account · no upload · works offline</span></div>
+      </div>
+      <div class="plist">
+        <div><h3>Local by default</h3><p>Student lists, comments and signatures stay in local browser storage on the device.</p></div>
+        <div><h3>Signature on-device</h3><p>The photo of the handwritten signature is cleaned up in the browser with canvas processing.</p></div>
+        <div><h3>Portable progress</h3><p>Teachers can export a progress file to carry half-finished work from school to home.</p></div>
+        <div><h3>Teacher in control</h3><p>Drafts are a starting point. The teacher reviews, edits and decides what each child receives.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="roadmap">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Roadmap</span>
+      <h2>From report comments to a classroom workflow suite.</h2>
+      <p>We are starting with one painful, recurring job and doing it carefully. The next stages bring in language models and agents, with the same rule: student data stays under the teacher's control.</p>
+    </div>
+    <div class="road">
+      <div class="road-item now">
+        <div class="phase"><i></i>Now · shipping</div>
+        <h3>End-of-term comment studio</h3>
+        <p>Offline drafting, handwritten signature cleanup, printable cards and Word/Excel export for elementary homeroom teachers.</p>
+        <ul><li>Sold as a download through our Xiaohongshu store</li><li>Current release: v2.2</li></ul>
+      </div>
+      <div class="road-item">
+        <div class="phase"><i></i>Next</div>
+        <h3>Optional Grok-assisted drafting</h3>
+        <p>An opt-in mode that uses the Grok API to suggest richer, more varied phrasing from the teacher's own notes, with names replaced before anything is sent.</p>
+        <ul><li>Teacher approves every suggestion</li><li>Offline mode remains the default</li></ul>
+      </div>
+      <div class="road-item">
+        <div class="phase"><i></i>Later</div>
+        <h3>Multi-agent classroom suite</h3>
+        <p>A set of assistants, coordinated with Grok Bot, for the recurring paperwork around a class: parent-meeting notes, report booklets, class newsletters and term summaries.</p>
+        <ul><li>One workspace for the homeroom teacher</li><li>Built on the same privacy-first foundation</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap founder">
+    <div class="founder-card">
+      <dl>
+        <dt>Company</dt><dd>ClassNote AI</dd>
+        <dt>Founder</dt><dd>Qinshuang Yu</dd>
+        <dt>Based in</dt><dd>Xiamen, China</dd>
+        <dt>Structure</dt><dd>One-person company</dd>
+        <dt>Product</dt><dd>ClassNote AI v2.2, offline HTML studio</dd>
+        <dt>Contact</dt><dd><a data-email href="mailto:founder@classnote.dpdns.org">founder@classnote.dpdns.org</a></dd>
+      </dl>
+    </div>
+    <div>
+      <span class="eyebrow">About</span>
+      <blockquote style="margin-top:16px">“A comment a child keeps for years should sound like someone who actually noticed them.”</blockquote>
+      <p style="margin-top:20px;color:var(--ink-2);font-size:16.5px">ClassNote AI is built by Qinshuang Yu, an independent founder in Xiamen. The product grew out of a simple observation: teachers spend hours at the end of each term writing comments, and the tools meant to help often produce the same generic sentences for every child. We build small, focused software that saves that time without flattening the child.</p>
+      <p class="sig-line">Qinshuang Yu · Founder, ClassNote AI</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap faq">
+    <div class="section-head" style="margin-bottom:0">
+      <span class="eyebrow">Questions</span>
+      <h2>Good to know.</h2>
+    </div>
+    <div class="faq-list">
+      <details open><summary>Is the demo the same as the product teachers buy?</summary><p>The demo on this site is an English preview of the workflow, built for visitors who don't read Chinese. The shipping product, v2.2, has a Chinese interface and is made for elementary homeroom teachers in China. The card shown at the top of this page is a real export from v2.2.</p></details>
+      <details><summary>Does it need an internet connection?</summary><p>No. The product is a single HTML file that opens in a normal browser and works offline. Rosters, comments and signatures are kept on the teacher's device.</p></details>
+      <details><summary>Does it write the comment instead of the teacher?</summary><p>It drafts. The teacher supplies the traits and the specific moment, then reviews and edits every comment before it goes to a pupil or family.</p></details>
+      <details><summary>What files can it export?</summary><p>Editable Word (.docx), Excel (.xlsx), CSV, print or PDF on A4 with cut lines, and 300 dpi PNG card images.</p></details>
+      <details><summary>How can I contact you?</summary><p>Email <a data-email href="mailto:founder@classnote.dpdns.org">founder@classnote.dpdns.org</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap inner">
+    <div>
+      <h2>See a comment <em>come together.</em></h2>
+      <p>Open the live demo, change the details, and download a real Word or Excel file from a sample class.</p>
+    </div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn btn-primary" href="demo.html">Open the live demo <span class="arr" aria-hidden="true">→</span></a>
+      <a class="btn btn-ghost" data-email href="mailto:founder@classnote.dpdns.org">Email the founder</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8" fill="#23402F"/><path d="M8 10.5c0-1.1.9-2 2-2h12c1.1 0 2 .9 2 2V23l-3.2-2.2H10c-1.1 0-2-.9-2-2v-8.3Z" fill="#F7F4EE"/><path d="M11.5 13h9M11.5 16.2h6" stroke="#23402F" stroke-width="1.6" stroke-linecap="round"/></svg><span>ClassNote <em>AI</em></span></a>
+        <p class="foot-about">An offline-first drafting and printable-card studio for elementary school homeroom teachers. Built and run as a one-person company by Qinshuang Yu in Xiamen, China.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="demo.html">Live demo</a></li>
+          <li><a href="index.html#product">How it works</a></li>
+          <li><a href="index.html#privacy">Privacy-first design</a></li>
+          <li><a href="index.html#roadmap">Roadmap</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="index.html#about">About the founder</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a data-email href="mailto:founder@classnote.dpdns.org">founder@classnote.dpdns.org</a></li>
+          <li>Xiamen, Fujian, China</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> ClassNote AI. All rights reserved.</span>
+      <span>Student data stays on the teacher's device.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/demo.js"></script>
+<script>
+  // Hero card and workflow figure: show the sample signature after local background removal.
+  window.addEventListener("DOMContentLoaded", function () {
+    if (!window.ClassNoteSampleSignature) return;
+    ClassNoteSampleSignature(function (url) {
+      if (!url) return;
+      document.querySelectorAll("[data-hero-sig], [data-sig-clean]").forEach(function (img) { img.src = url; img.style.display = "block"; img.hidden = false; });
+    });
+  });
+</script>
+</body>
+</html>
